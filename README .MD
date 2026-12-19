@@ -1,4 +1,4 @@
-🤖 Customer Support Memory Agent
+🤖 Memora – AI Customer Support Agent
 
 An AI-powered customer support assistant that remembers previous customer conversations using Hindsight Cloud and Groq AI.
 
